@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>วิทยาลัยเทคโนโลยีเกวลินบริหารธุรกิจ - เข้าสู่ระบบ</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --royal-blue: #003399;
+            --light-cyan: #4dc2eb;
+            --gold-accent: #e5a524;
+            --background-clean: #ffffff
+        }
+
+        body {
+            font-family: Inter, sans-serif
+        }
+
+        .serif-font {
+            font-family: Crimson Pro, serif
+        }
+    </style>
+    <script
+        id="tailwind-config">tailwind.config = { theme: { extend: { colors: { "royal-blue": "#003399", "light-cyan": "#4dc2eb", "gold-accent": "#e5a524" } } } }</script>
+</head>
+
+<body class="bg-white min-h-screen">
+    <main class="w-full min-h-screen flex flex-col md:flex-row">
+        <section
+            class="hidden md:flex md:w-1/2 lg:w-3/5 relative overflow-hidden items-center justify-center p-12 lg:p-24 bg-royal-blue">
+            <div class="absolute inset-0"><img alt="วิทยาเขตวิทยาลัยเกวลิน"
+                    class="w-full h-full object-cover opacity-40 grayscale-[20%]"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm5Hv-APewdGzzWtR2wLvXADDzIq9UypRbgh4CVA0PkOoi50KUxEICE_A1ssK3eygVpise-eN7l6cnxTMEm_x4Dn41K4J-g2oDxUkYNJAvzwx0QIG9UMxsDZ2VRTAn7Lg-KsuCoH3l7MYywOMBX3IGhlTuLLpQZiUlucDhYQg5FcGf4q6RKNVRX_WD6QGlG9xDeAnNBM_Zl6_E2dwXLyeisMpj4U5n5NOoi3FNngWBl_hQY0eVNyyMBohRXHJt3Xi92db7sEU6Ygc">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-br from-royal-blue/90 via-royal-blue/70 to-royal-blue/95"></div>
+            <div class="relative z-10 max-w-xl">
+                <div class="mb-12">
+                    <div class="inline-block px-4 py-1 border border-light-cyan/40 bg-white/5 rounded-full mb-6"><span
+                            class="text-light-cyan text-sm font-semibold tracking-widest uppercase">ความเป็นเลิศ
+                            ทางวิชาการ</span></div>
+                    <h1 class="serif-font text-5xl lg:text-7xl text-white mb-8 leading-tight font-bold">
+                        วิทยาลัยเทคโนโลยีเกวลินบริหารธุรกิจ</h1>
+                    <div class="h-1.5 w-20 bg-gold-accent mb-8 shadow-sm"></div>
+                    <p class="text-blue-50 text-xl leading-relaxed max-w-lg font-light">
+                        มอบการศึกษาคุณภาพด้านบริหารธุรกิจและเทคโนโลยี ตั้งแต่ปี 2002 ยินดีต้อนรับสู่พอร์ทัล
+                        วิชาการอย่างเป็นทางการ</p>
+                </div>
+            </div>
+        </section>
+        <section class="w-full md:w-1/2 lg:w-2/5 flex items-center justify-center p-8 lg:p-20 bg-white">
+            <div class="w-full max-w-md">
+                <div class="text-center mb-10">
+                    <div class="inline-block mb-6"><img alt="โลโก้วิทยาลัย" class="h-32 w-auto mx-auto object-contain"
+                            src="โลโก้.jpg"></div>
+                    <h2 class="text-2xl font-bold text-gray-900 serif-font tracking-tight">เข้าสู่ระบบ</h2>
+                    <p class="text-gray-500 mt-1">กรุณาใส่ข้อมูลประจำตัวเพื่อเข้าสู่ระบบ</p>
+                </div>
+                <form class="space-y-6">
+                    <div><label for="id"
+                            class="block text-sm font-bold text-royal-blue mb-2 uppercase tracking-wide">รหัสนักเรียน /
+                            บุคลากร</label>
+                        <div class="relative"><input id="id" name="id" placeholder="หมายเลขประจำตัว" required
+                                type="text"
+                                class="w-full pl-12 pr-4 py-4 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-royal-blue focus:border-royal-blue transition-all outline-none text-gray-900 placeholder:text-gray-400 font-medium">
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-2"><label for="password"
+                                class="text-sm font-bold text-royal-blue uppercase tracking-wide">รหัสผ่าน</label></div>
+                        <div class="relative"><input id="password" name="password" placeholder="••••••••" required
+                                type="password"
+                                class="w-full pl-12 pr-12 py-4 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-royal-blue focus:border-royal-blue transition-all outline-none text-gray-900 placeholder:text-gray-400 font-medium"><button
+                                type="button"
+                                class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-royal-blue transition-colors"><span
+                                    class="material-symbols-outlined text-xl">visibility</span></button></div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center"><input id="remember" name="remember" type="checkbox"
+                                class="h-4 w-4 text-royal-blue focus:ring-royal-blue border-gray-300 rounded"><label
+                                for="remember"
+                                class="ml-2 block text-sm text-gray-600 font-medium">จดจำการเข้าสู่ระบบ</label></div><a
+                            href="#"
+                            class="text-sm font-bold text-royal-blue hover:text-light-cyan transition-colors">ลืมรหัสผ่าน?</a>
+                    </div><a href="หน้าบ้าน.html" type="submit"
+                        class="w-full bg-royal-blue hover:bg-[#002b80] text-white font-bold py-4 px-6 rounded-lg transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3 group border-b-4 border-[#001f4d]"><span
+                            class="uppercase tracking-widest">เข้าสู่ระบบ</span><span
+                            class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform"></span></a>
+                </form>
+                <div class="mt-10 pt-8 border-t border-gray-100">
+                    <div class="flex flex-col gap-6">
+                        <div class="flex items-start gap-4 p-4 bg-blue-50 rounded-xl"><span
+                                class="material-symbols-outlined text-royal-blue">info</span>
+                            <div>
+                                <p class="text-sm font-bold text-royal-blue">ฝ่ายสนับสนุน</p>
+                                <p class="text-xs text-blue-800/70 leading-relaxed mt-0.5">
+                                    ติดต่อสำนักงานรับสมัครนักเรียนหรือฝ่ายสนับสนุนทางเทคนิคหากพบปัญหาในการยืนยันตัวตน
+                                </p>
+                            </div>
+                        </div><button
+                            class="w-full flex items-center justify-center gap-3 px-4 py-3.5 border border-gray-200 rounded-lg hover:bg-gray-50 transition-all text-sm font-bold text-gray-700 uppercase tracking-tight"><svg
+                                class="w-5 h-5" viewBox="0 0 23 23">
+                                <path d="M1 1h10v10H1z" fill="#f35325"></path>
+                                <path d="M12 1h10v10H12z" fill="#81bc06"></path>
+                                <path d="M1 12h10v10H1z" fill="#05a6f0"></path>
+                                <path d="M12 12h10v10H12z" fill="#ffba08"></path>
+                            </svg>บัญชีสถาบัน</button>
+                    </div>
+                </div>
+                <footer class="mt-12 text-center">
+                    <p class="text-[10px] text-gray-400 uppercase tracking-[0.2em] font-bold">© 2024
+                        วิทยาลัยเทคโนโลยีเกวลินบริหารธุรกิจ</p>
+                </footer>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
